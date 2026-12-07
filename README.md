@@ -4,6 +4,14 @@ My hands-on writeups for TryHackMe's Advent of Cyber 2026, documenting each day'
 
 Also serving as the script source for my YouTube playlist covering the same material.
 
+## The Story
+
+A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to defend the town. Each day's room uncovers another piece of who's lurking in Wareville's systems — and stops them before Christmas is ruined.
+
 ## Days
 
-(index will grow as each day is added)
+| Day | Room | Status |
+|-----|------|--------|
+| 1   | TBD  | In progress |
+
+(table fills in as each day is completed)
