@@ -106,8 +106,6 @@ The point lands harder once you're actually guessing instead of reading about it
 
 Score: 2/3 solved live, third one confirmed after the fact. The miss is as instructive as the hits: people don't always password the event they're proudest of — sometimes it's just their name plus the year that mattered to them. There's no fully generalizable rule for guessing it, which is exactly why relying on "attackers can't guess this specific thing" is a bad defense in the first place — length and randomness remove the guessing game entirely, rather than just making it harder.
 
-*(The Break-In and The Spare Key challenges, plus the room's final flags, are still open — to be picked up and added here next session.)*
-
 ## Answers
 
 | # | Question | Answer |
