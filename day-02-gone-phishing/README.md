@@ -48,6 +48,32 @@ Stacked together, even a careful reader feels the pull.
 
 Spam filters and automated email checks catch a lot of this in the background, but they're not perfect, and polished AI-written phishing slips through — which makes **the reader the last line of defense.** McSkidy held that line because she knew what to look for (the subject of Task 3).
 
+### Task 3 — Reading the Red Flags
+
+Opens with a real-world case that's almost painful in hindsight: in March 2016, a senior staffer on a US presidential campaign received a fake Google security alert warning that his password had been used by someone else, with a button to change it immediately. The email was flagged and forwarded to the campaign's own help desk — who replied that it was **legitimate**. The aide who wrote that reply later said he'd meant to type *illegitimate*. On that clearance, the button was clicked, credentials went into a lookalike login page, and the resulting leaked Gmail messages became a major story that year. The attackers didn't break Google — they persuaded a busy, trusted gatekeeper to hand over the key, through one typo's worth of false confidence.
+
+The lesson: the check happened, it just landed on the wrong answer — which is exactly why a *checklist* of independent signals matters more than any single judgment call.
+
+**The persuasion levers from Task 2 leave fingerprints — five concrete red flags to check:**
+
+1. **Real sender vs. display name** — the friendly name ("TBFC HR") is just a label the sender chooses; anyone can set it. What matters is the real address underneath it (tap/click the name to expand it). A mismatch between label and address is the first flag.
+2. **Lookalike domains** — attackers register domains that survive a glance and fail a careful look: `wareville.thm` vs `wareviIle.thm` (lowercase `l` swapped for capital `I`), or `wareville-hr.thm`, or `warevile.thm` (dropped letter).
+3. **Masked links** — the visible link text is not necessarily the real destination; a button reading "Confirm my holiday" can point anywhere.
+4. **Urgency and pressure** — "act today or lose your paid December off." Real organizations rarely demand action in the next five minutes; pressure exists specifically to stop you thinking.
+5. **Generic greetings** — "Dear Customer" instead of your actual name often means the same message went to thousands of people at once.
+
+One old rule is dead: bad spelling used to be the tell. AI now writes flawless, personalized phishing, so **clean grammar is no longer proof of anything.**
+
+**Checking a link without clicking it:**
+- Desktop — hover your mouse over the link and read the true destination shown in the browser's bottom corner
+- Mobile — press and hold (long-press) to preview the address in a popup
+
+If the preview domain doesn't match the promised text, don't click. For an unexpected request, confirm through a **second channel** — call a number you already trust, not any contact detail inside the suspicious message itself.
+
+The verification order that generalizes to any inbox: **verify the source → verify the destination → verify the request** — treating urgency as a reason to slow down, not speed up.
+
+Notably, in the 2016 case, the sender address looked right, the greeting used his first name, and the grammar was clean — four of five signals passed. The link was the one tell: it pointed to a shortened `bit.ly` address, and no genuine Google security alert ever routes through a link shortener. **When four signals look fine, the fifth still decides it.**
+
 ## Answers
 
 | # | Question | Answer |
@@ -55,9 +81,12 @@ Spam filters and automated email checks catch a lot of this in the background, b
 | 1 | Phishing tricks a person into acting rather than breaking into software. What is the general category of attack this makes it? | **Social engineering** |
 | 2 | The Wareville email pushes readers to act before the offer disappears. Which persuasion lever does that time pressure create? | **Urgency** |
 | 3 | The Google and Facebook fraud reached the staff who paid the invoices, never the security teams. Phishing therefore targets ______ rather than machines? | **People / humans (human judgment)** |
+| 4 | On a desktop, what action lets you preview a link's true destination without clicking it? | **Hover (mouse over the link)** |
+| 5 | An email's display name reads TBFC HR, but the real address uses a capital I where a lowercase l should be. What kind of deceptive domain is this? | **Lookalike domain** |
+| 6 | Before acting on an unexpected, urgent request, you should confirm it through a separate, known-good route. What is this route called? | **Second channel** |
 
 ## Key Takeaway
 
-The Google/Facebook case is the sharpest possible illustration that phishing isn't a "gullible user" problem — it worked on two of the best-resourced tech companies in the world because it targeted the one layer no firewall patches: human judgment under authority, reward, and time pressure. Scale and personalization (now AI-assisted) have removed the old visual tells, so the fix isn't "look for bad grammar" anymore — it's recognizing the *persuasion pattern itself*, which is what Task 3 covers next.
+The Google/Facebook case (Task 2) showed phishing defeats judgment, not firewalls. The 2016 campaign case sharpens that further: even when the judgment call *is made*, a single typo in a help-desk reply ("legitimate" vs "illegitimate") was enough to undo it. That's the real argument for a checklist over gut instinct — five independent, mechanical checks don't depend on one tired person getting one word right under time pressure.
 
-*(Task 3 — Reading the Red Flags — to be picked up and added here next session.)*
+*(Task 4 onward — running the five-point checklist against a live Wareville inbox — to be picked up and added here next session.)*
