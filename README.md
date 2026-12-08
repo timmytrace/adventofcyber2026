@@ -13,5 +13,6 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | Day | Room | Status |
 |-----|------|--------|
 | 1   | [Key Under the Mat](day-01-key-under-the-mat/README.md) | ✅ Done |
+| 2   | [Gone Phishing](day-02-gone-phishing/README.md) | 🟡 In progress (Task 3 next) |
 
 (table fills in as each day is completed)
