@@ -85,8 +85,14 @@ Notably, in the 2016 case, the sender address looked right, the greeting used hi
 | 5 | An email's display name reads TBFC HR, but the real address uses a capital I where a lowercase l should be. What kind of deceptive domain is this? | **Lookalike domain** |
 | 6 | Before acting on an unexpected, urgent request, you should confirm it through a separate, known-good route. What is this route called? | **Second channel** |
 
+### Task 4 — Sit in McSkidy's Chair
+
+The final task puts the five-point checklist from Task 3 into live practice: a simulated Wareville inbox, the same emails that convinced the whole town to leave, one at a time. For each message: expand the sender to see the real address, hover/long-press the link to reveal its true destination, and weigh the greeting, urgency, and offer — then call it real or phishing. Wrong answers reveal the red flags and explain the verdict, turning the five rules into pattern recognition rather than a memorized list.
+
+**The twist worth remembering:** not every alarming email is fake, and not every well-written one is real. A genuine message can still use a scary subject line and demand quick action. A lookalike domain or a mismatched link gives away most scams long before tone or spelling does — and some phishing comes from a **real, correct address** because the sender's own mailbox was compromised first. That's why an unexpected request still needs a second-channel confirmation even when the sender *and* the link both check out: judge the sender and the destination, not the mood.
+
+**Flag:** `THM{wareville_mcskidy_last_line_of_defense}`
+
 ## Key Takeaway
 
-The Google/Facebook case (Task 2) showed phishing defeats judgment, not firewalls. The 2016 campaign case sharpens that further: even when the judgment call *is made*, a single typo in a help-desk reply ("legitimate" vs "illegitimate") was enough to undo it. That's the real argument for a checklist over gut instinct — five independent, mechanical checks don't depend on one tired person getting one word right under time pressure.
-
-*(Task 4 onward — running the five-point checklist against a live Wareville inbox — to be picked up and added here next session.)*
+The Google/Facebook case (Task 2) showed phishing defeats judgment, not firewalls. The 2016 campaign case sharpens that further: even when the judgment call *is made*, a single typo in a help-desk reply ("legitimate" vs "illegitimate") was enough to undo it. That's the real argument for a checklist over gut instinct — five independent, mechanical checks don't depend on one tired person getting one word right under time pressure. And Task 4's twist is the sharpest point in the whole room: the checklist isn't "does this feel off," it's "does the sender and the destination verify" — because a compromised real account proves even a correct-looking sender isn't sufficient on its own.
