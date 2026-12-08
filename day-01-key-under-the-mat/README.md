@@ -1,0 +1,72 @@
+# Day 1 — Key Under the Mat
+
+**Event:** TryHackMe Advent of Cyber 2026
+**Room:** Key Under the Mat
+**Category:** Password Security Fundamentals
+**Difficulty:** Beginner
+
+## The Story
+
+McSkidy's SOC dashboard had been blinking non-stop since dawn. Dozens of alerts poured in overnight, but one made her stomach drop: unauthorised access confirmed on **SleighTrack**, Wareville's mission-critical gift-tracking system. Someone had walked straight into multiple elf accounts and tampered with shipment routes across three entire regions.
+
+Investigating, the pattern was obvious — every compromised account shared one thing: a terrible password.
+
+| Elf | Password |
+|-----|----------|
+| Frosty | `snowflake123` |
+| Jingle | `santa` |
+| Tinsel | `wareville1` |
+
+None of these would have slowed down even an amateur attacker. Before the team can draft a password policy for the whole town, the job is to understand exactly *why* these passwords failed, and what makes a password actually strong.
+
+## Learning Objectives
+
+- Understand what makes a password weak or strong
+- Build a strong password using known best practices
+- Understand password managers and multi-factor authentication (MFA)
+
+## Walkthrough
+
+### Why passwords fail
+
+A weak password is one an attacker can guess, crack, or simply find with minimal effort. There's a short list of recurring mistakes behind almost every weak password:
+
+- **Keyboard patterns** — e.g. `qwerty`, `asdfgh`
+- **Personal data** — names, birthdays, pet names
+- **Dictionary words** — plain language, no complexity
+- **Password reuse** — same password across multiple accounts
+- **Poor storage** — written down, unencrypted, shared insecurely
+
+The analogy the room uses is a good one: a common password is like locking your front door but leaving the key under the welcome mat — it's the first place an intruder checks.
+
+| Password | Why it's weak |
+|---|---|
+| `123456` | Simple numeric pattern; the #1 most common password globally |
+| `password` | A literal dictionary word; on every attacker's list |
+| `sarah1990` | First name + birth year; guessable from social media |
+| `qwerty` | Keyboard-walk pattern; instantly crackable |
+| `iloveyou` | Common phrase; top-20 leaked password every year |
+| `Fluffy99` | Pet name + short number string |
+
+### How attackers actually exploit this
+
+Knowing *why* a password is weak only matters because it maps directly to how it gets broken:
+
+| Attack | How it works | What it exploits |
+|---|---|---|
+| **Brute force** | Tries every possible character combination systematically | Short passwords, limited character variety |
+| **Dictionary attack** | Tests a pre-built list of common words/phrases/leaked passwords | Dictionary words, predictable substitutions |
+| **Credential stuffing** | Reuses stolen username/password pairs across multiple services | Password reuse across accounts |
+
+Applying this back to the elves: `123456` would fall to brute force in under a second; `password` is a top entry in every dictionary list; and if Frosty reused `snowflake123` on both SleighTrack and his personal email, one breach anywhere compromises both accounts — that's credential stuffing.
+
+## Answers
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Which attacker technique reuses the same leaked password across multiple services? | **Credential stuffing** |
+| 2 | What is the name of the error users make when they create passwords such as `qwerty`, `tyuiop`? | **Keyboard walk pattern** |
+
+## Key Takeaway
+
+Weak passwords aren't broken by clever hacking — they're broken by predictability. Every attack technique above only works because a human took a shortcut somewhere: a short password, a dictionary word, or reuse. The fix isn't cleverness either — it's length, randomness, uniqueness per account, and (as the room sets up next) offloading the memory problem to a password manager plus MFA as a second layer.
