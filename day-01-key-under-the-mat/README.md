@@ -72,6 +72,24 @@ A strong password rests on three ideas: it's **long**, it's **unpredictable**, a
 
 **Step 3 — Sprinkle in complexity.** Numbers and symbols (used as separators, for example) raise the bar further and satisfy sites that require them — but this is the finishing touch, not the foundation. Predictable substitutions like `password` → `P@ssw0rd!` don't fool modern cracking tools, since those swaps are tried automatically. Length and randomness do the real work; complexity just polishes it.
 
+### Password managers and the reuse problem
+
+McSkidy's investigation found the real danger wasn't just weak passwords — it was the elves **reusing** them across SleighTrack and their personal accounts. It's the same mistake as using one key for your house, car, and office: lose it once and everything is open. When one site is breached, attackers take the leaked password and try it everywhere else (credential stuffing again, from a different angle).
+
+The fix is a **password manager** — a secure vault that generates a unique, random password per account and stores them all. You only need to remember one password, the **master password**; the manager handles autofill, new-password generation, and breach warnings. Options range from cloud-based (e.g. 1Password) to fully offline/local (e.g. KeePass), depending on how much you want tied to a third-party service.
+
+### Multi-Factor Authentication (MFA)
+
+Even a perfect password has one structural weakness: it's *something you know*, and anything you know can be stolen — most commonly via phishing, where an elf types a flawless passphrase into a fake login page that looks identical to the real one. At that point password complexity is irrelevant; the attacker just has the password.
+
+MFA closes that gap by requiring two or more proofs of identity from **different categories**:
+
+- **Something you know** — password or PIN
+- **Something you have** — phone, authenticator app, hardware key
+- **Something you are** — fingerprint, face
+
+Stealing one factor isn't enough — the attacker still doesn't have the others.
+
 ## Answers
 
 | # | Question | Answer |
@@ -79,6 +97,7 @@ A strong password rests on three ideas: it's **long**, it's **unpredictable**, a
 | 1 | Which attacker technique reuses the same leaked password across multiple services? | **Credential stuffing** |
 | 2 | What is the name of the error users make when they create passwords such as `qwerty`, `tyuiop`? | **Keyboard walk pattern** |
 | 3 | What is the most important best practice you should use in a password? | **Length (make it longer)** |
+| 4 | What is the name of the password you can't forget when you are using a password manager? | **Master password** |
 
 ## Key Takeaway
 
