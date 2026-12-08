@@ -1,4 +1,4 @@
-# Day 1 — Key Under the Mat
+# Day 2 — Key Under the Mat
 
 **Event:** TryHackMe Advent of Cyber 2026
 **Room:** Key Under the Mat

@@ -1,4 +1,4 @@
-# Day 2 — Gone Phishing
+# Day 3 — Gone Phishing
 
 **Event:** TryHackMe Advent of Cyber 2026
 **Room:** Gone Phishing
