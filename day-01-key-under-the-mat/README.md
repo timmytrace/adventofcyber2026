@@ -60,12 +60,25 @@ Knowing *why* a password is weak only matters because it maps directly to how it
 
 Applying this back to the elves: `123456` would fall to brute force in under a second; `password` is a top entry in every dictionary list; and if Frosty reused `snowflake123` on both SleighTrack and his personal email, one breach anywhere compromises both accounts — that's credential stuffing.
 
+### Building a strong password
+
+A strong password rests on three ideas: it's **long**, it's **unpredictable**, and it's **used in only one place**. Rather than just listing rules, the room walks through fixing a terrible password one step at a time.
+
+**Starting point:** a single dictionary word — short, and near the top of every leaked-password list. An attacker's tool guesses it almost instantly.
+
+**Step 1 — Make it longer.** Length is the single most important lever you have. Every extra character multiplies the number of combinations an attacker has to try. Turning a single word into a handful of words is already a massive jump in strength.
+
+**Step 2 — Make it unpredictable.** A string of related words is still a pattern an attacker expects. Length alone only helps if the attacker can't also guess the *shape*. The fix: pick words that are random and unrelated — ideally via a tool or dice roll, not chosen by you. Self-picked words "feel" random but usually aren't, because our brains default to familiar associations.
+
+**Step 3 — Sprinkle in complexity.** Numbers and symbols (used as separators, for example) raise the bar further and satisfy sites that require them — but this is the finishing touch, not the foundation. Predictable substitutions like `password` → `P@ssw0rd!` don't fool modern cracking tools, since those swaps are tried automatically. Length and randomness do the real work; complexity just polishes it.
+
 ## Answers
 
 | # | Question | Answer |
 |---|---|---|
 | 1 | Which attacker technique reuses the same leaked password across multiple services? | **Credential stuffing** |
 | 2 | What is the name of the error users make when they create passwords such as `qwerty`, `tyuiop`? | **Keyboard walk pattern** |
+| 3 | What is the most important best practice you should use in a password? | **Length (make it longer)** |
 
 ## Key Takeaway
 
