@@ -90,6 +90,24 @@ MFA closes that gap by requiring two or more proofs of identity from **different
 
 Stealing one factor isn't enough — the attacker still doesn't have the others.
 
+### PassSec — practical OSINT password guessing
+
+The room's practical exercise is a static game built by "Elf Robin": given a social-media-style profile (bio, follower counts, a handful of posts), guess that person's password using only what's publicly visible — 5 attempts per profile, with the game highlighting a clue after each miss.
+
+The point lands harder once you're actually guessing instead of reading about it: attackers don't brute-force these, they just read your posts. A pet's name, a nickname for a car, an anniversary date buried in a caption — any of it is a viable password seed, and most people use exactly that kind of detail because it's memorable *to them*.
+
+**The Stalker's Notebook round — three profiles, think like the attacker:**
+
+| Profile | Key OSINT clue | Password |
+|---|---|---|
+| Elf Jake T. | Named his (used) Mustang "Bessie" | `Bessie2015` ✅ |
+| Elf Priya K. | Cat named Milo; married 7 years as of 2019 → married 2012 | `Milo2012` ✅ |
+| Elf Tom R. | "State champs in 2011" post | `Tom2011` ✅ (missed on `Champs2011` / `StateChamps2011` first — the actual pattern used his own first name, not the event name) |
+
+Score: 2/3 solved live, third one confirmed after the fact. The miss is as instructive as the hits: people don't always password the event they're proudest of — sometimes it's just their name plus the year that mattered to them. There's no fully generalizable rule for guessing it, which is exactly why relying on "attackers can't guess this specific thing" is a bad defense in the first place — length and randomness remove the guessing game entirely, rather than just making it harder.
+
+*(The Break-In and The Spare Key challenges, plus the room's final flags, are still open — to be picked up and added here next session.)*
+
 ## Answers
 
 | # | Question | Answer |
