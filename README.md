@@ -17,5 +17,6 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | 3   | [Gone Phishing](day-03-gone-phishing/README.md) | ✅ Done |
 | 4   | [Whoami?](day-04-whoami/README.md) | ✅ Done |
 | 5   | [Open House](day-05-open-house/README.md) | ✅ Done |
+| 6   | [hLLM Alone](day-06-hllm-alone/README.md) | ✅ Done |
 
 (table fills in as each day is completed)
