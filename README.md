@@ -18,6 +18,6 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | 4   | [Whoami?](day-04-whoami/README.md) | ✅ Done |
 | 5   | [Open House](day-05-open-house/README.md) | ✅ Done |
 | 6   | [hLLM Alone](day-06-hllm-alone/README.md) | ✅ Done |
-| 7   | [Home (Page) Alone](day-07-home-page-alone/README.md) | 🟡 In progress (Task 2 next) |
+| 7   | [Home (Page) Alone](day-07-home-page-alone/README.md) | ✅ Done |
 
 (table fills in as each day is completed)
