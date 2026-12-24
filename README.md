@@ -1,12 +1,14 @@
 # Advent of Cyber 2026 — Writeups
 
-My hands-on writeups for TryHackMe's Advent of Cyber 2026, documenting each day's room: scenario, tools used, step-by-step approach, and the flag(s).
+**Status: Complete 🎄** My hands-on writeups for TryHackMe's Advent of Cyber 2026, documenting each day's room: scenario, tools used, step-by-step approach, and the flag(s).
 
 Also serving as the script source for my YouTube playlist covering the same material.
 
 ## The Story
 
-A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to defend the town. Each day's room uncovers another piece of who's lurking in Wareville's systems — and stops them before Christmas is ruined.
+A suspicious holiday offer empties Wareville, leaving McSkidy home alone to defend the town from the GET Bandits — Echo and Techo. Over four weeks, a single phishing email unravels into open-source recon, web exploitation, infrastructure compromise, and a final AI-security-and-cloud-powered takedown, after Techo goes rogue on his own partner and has to be tracked down and locked out for good.
+
+> *Note: day numbers below follow my actual TryHackMe completion dates, not a strict 1–24 order — Days 11–19 were completed on the platform but aren't documented here.*
 
 ## Days
 
@@ -26,5 +28,13 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | 21  | [Top of the Stairs](day-21-top-of-the-stairs/README.md) | ✅ Done |
 | 22  | [Booby-Trapped Invite](day-22-booby-trapped-invite/README.md) | ✅ Done |
 | 23  | [IAM Home Alone](day-23-iam-home-alone/README.md) | ✅ Done |
+| 24  | [Merry Christmas, Ya Filthy Animal](day-24-merry-christmas-ya-filthy-animal/README.md) | ✅ Done — Series Finale |
 
-(table fills in as each day is completed)
+## Series Summary
+
+- **Week 1 — Foundations:** password security, phishing/social engineering, Linux fundamentals, OSINT, how LLMs generate text, web mechanics (HTML/CSS/JS, DNS, HTTP)
+- **Week 2 — Web exploitation:** directory brute-forcing, IDOR, SQL injection auth bypass
+- **Week 3 — Offense & infrastructure:** nmap recon, port knocking, Linux privilege escalation (CVE-2025-32463)
+- **Week 4 — AI & cloud security:** indirect prompt injection, AWS IAM enumeration and privilege escalation
+
+Flag `THM{A0C_2026_C0mpl3t3}` closes it out. 🏁
