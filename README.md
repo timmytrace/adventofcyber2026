@@ -25,5 +25,6 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | 20  | [Casing the Joint](day-20-casing-the-joint/README.md) | ✅ Done |
 | 21  | [Top of the Stairs](day-21-top-of-the-stairs/README.md) | ✅ Done |
 | 22  | [Booby-Trapped Invite](day-22-booby-trapped-invite/README.md) | ✅ Done |
+| 23  | [IAM Home Alone](day-23-iam-home-alone/README.md) | ✅ Done |
 
 (table fills in as each day is completed)
