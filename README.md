@@ -22,5 +22,6 @@ A suspicious holiday offer has emptied Wareville, leaving McSkidy home alone to 
 | 8   | [Behind Every Door](day-08-behind-every-door/README.md) | ✅ Done |
 | 9   | [Next Door Neighbour](day-09-next-door-neighbour/README.md) | ✅ Done |
 | 10  | [Let Myself In](day-10-let-myself-in/README.md) | ✅ Done |
+| 20  | [Casing the Joint](day-20-casing-the-joint/README.md) | ✅ Done |
 
 (table fills in as each day is completed)
